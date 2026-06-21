@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Строительные и Ремонтные Работы</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background-color: #232f3e;
+            color: white;
+            padding: 30px 20px;
+            border-bottom: 5px solid #ff9900;
+        }
+        .header-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            color: #ff9900;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .contacts-top {
+            text-align: right;
+            font-size: 15px;
+        }
+        .phone-top {
+            font-size: 22px;
+            font-weight: bold;
+            color: #ff9900;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .intro {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .section-title {
+            text-align: center;
+            color: #232f3e;
+            font-size: 28px;
+            margin-top: 40px;
+            margin-bottom: 30px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid #ff9900;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #232f3e;
+            font-size: 22px;
+        }
+        .card p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+        .price {
+            font-weight: bold;
+            color: #232f3e;
+            margin: 15px 0;
+            font-size: 16px;
+        }
+        .btn {
+            display: block;
+            background-color: #25D366; /* Зеленый цвет WhatsApp */
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            text-align: center;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #128C7E; /* Темно-зеленый при наведении */
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #232f3e;
+            color: white;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>МАСТЕР-СТРОЙ</h1>
+                <p>Строительные и монтажные услуги любой сложности</p>
+            </div>
+            <div class="contacts-top">
+                <a href="tel:+996555123456" class="phone-top">📞 996 (555) 959 295</a>
+                <div>Пн-Сб: 8:00 - 20:00</div>
+                <div>Выезд по городу и области</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Качественная работа от мастеров своего дела</h2>
+            <p>Выполняем как отдельные выезды, так и крупные объекты под ключ. Работаем на совесть, используем проверенные материалы и строго соблюдаем технологии.</p>
+        </div>
+
+        <h2 class="section-title">Наши основные услуги</h2>
+        <div class="services-grid">
+            
+            <div class="card">
+                <div>
+                    <h3>🏠 Кровельные работы</h3>
+                    <p>Монтаж и ремонт крыш любой сложности. Работаем с металлочерепицей, профнастилом, мягкой кровлей. Утепление крыши и установка водосточных систем.</p>
+                </div>
+                <div>
+                    <div class="price">Цена: от замера</div>
+                    <a href="https://wa.me/сюда_вставь_номер?text=Здравствуйте!%20Меня%20интересуют%20кровельные%20работы" target="_blank" class="btn">Написать в WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>🚰 Сантехнические работы</h3>
+                    <p>Полный монтаж систем водоснабжения и канализации. Разводка труб, установка теплых полов, подключение котлов, радиаторов отопления, раковин и унитазов.</p>
+                </div>
+                <div>
+                    <div class="price">Цена: от объема</div>
+                    <a href="https://wa.me/сюда_вставь_номер?text=Здравствуйте!%20Меня%20интересуют%20сантехнические%20работы" target="_blank" class="btn">Написать в WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>⚡ Электромонтаж</h3>
+                    <p>Безопасная проводка электрики под ключ в домах и квартирах. Штробление стен, сборка электрощитов, установка автоматов, розеток, выключателей и освещения.</p>
+                </div>
+                <div>
+                    <div class="price">Цена: от точки</div>
+                    <a href="https://wa.me/сюда_вставь_номер?text=Здравствуйте!%20Меня%20интересует%20электромонтаж" target="_blank" class="btn">Написать в WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h3>🧱 Фундаменты и кладка</h3>
+                    <p>Заливка надежного фундамента (ленточный, плитный). Возведение стен из кирпича, пескоблока, газоблока. Быстро, ровно и строго по уровню.</p>
+                </div>
+                <div>
+                    <div class="price">Цена: от куба</div>
+                    <a href="https://wa.me/сюда_вставь_номер?text=Здравствуйте!%20Меня%20интересует%20фундамент%20и%20кладка%20стен" target="_blank" class="btn">Написать в WhatsApp</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Строительная бригада «Мастер-Строй». Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
